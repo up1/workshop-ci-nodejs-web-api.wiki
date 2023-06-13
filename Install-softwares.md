@@ -27,3 +27,5 @@ $sudo systemctl status nginx
 $sudo systemctl restart nginx
 $sudo systemctl reload nginx
 ```
+
+Deploy file to `/var/www/html/`
