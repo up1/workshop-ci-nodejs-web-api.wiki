@@ -1,0 +1,1 @@
+* [JSDoc and TSDoc](https://javascript.plainenglish.io/compare-javascript-jsdoc-with-typescript-tsdoc-for-documentation-a6984de1f2c5)
