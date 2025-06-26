@@ -8,7 +8,7 @@ $ulimit -u 8192
 
 Create container
 ```
-$docker container run -d --name sonarqube -p 9000:9000 sonarqube:10.0.0-community
+$docker container run -d --name sonarqube -p 9000:9000 sonarqube:25.6.0.109173-community
 $docker container logs sonarqube --follow 
 ```
 
